@@ -1,0 +1,13 @@
+class Karyawan:
+  def __init__(self, nama):
+    self.nama = nama
+    self.__gaji = 0
+    
+  def get_gaji(self):
+    return self.__gaji
+
+  def set_gaji(self, gaji_baru):
+    if gaji_baru >= 0:
+      self.__gaji = gaji_baru
+    else:
+      print("Gaji tidak boleh bernilai negatif!")
